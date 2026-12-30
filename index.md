@@ -20,6 +20,8 @@ Specific applications are to chiral EFT, pionless and halo EFT, and to electrowe
 
 <hr>
 
+**Upcoming workshop:** BUQEYE Christian Drischler is co-organizing the ECT\* workshop [*Theory-Guided Emulation in the Age of Data-Driven Science*](https://indico.ectstar.eu/event/303/) in Trento, Italy, July 26–30, 2027, with Stefano Brolli, Petar Mlinarić, and Alberto Scalesi. It brings together experts in nuclear theory, applied mathematics, and Bayesian statistics. Registration is open March 29 – June 25, 2027.
+
 **Congratulations:** BUQEYE Dick Furnstahl was selected to receive the American Physical Society's <a href="https://www.aps.org/funding-recognition/prize/herman-feshbach-prize">2025 Herman Feshbach Prize in Theoretical Nuclear Physics</a>. The citation reads:
 
 > For foundational contributions to calculations of nuclei, including applying the Similarity Renormalization Group to the nuclear force, grounding nuclear density functional theory in those forces, and using Bayesian methods to quantify the uncertainties in effective field theory predictions of nuclear observables.
