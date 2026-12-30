@@ -1,7 +1,7 @@
 ---
 title: "From chiral EFT to perturbative QCD: a Bayesian model mixing approach to symmetric nuclear matter"
 author: Alexandra Semposki, Christian Drischler, Dick Furnstahl, Jordan Melendez, and Daniel Phillips
-doi: "https://doi.org/10.48550/arXiv.2404.06323" 
+doi: "10.1103/PhysRevC.111.035804" 
 arxiv: "2404.06323"
 pub: "Phys. Rev. C 111, 035804"
 link: "https://journals.aps.org/prc/abstract/10.1103/PhysRevC.111.035804"

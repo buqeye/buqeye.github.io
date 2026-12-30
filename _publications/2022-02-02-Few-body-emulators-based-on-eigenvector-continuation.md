@@ -1,5 +1,5 @@
 ---
-title: "Chapter 'Fast emulation of quantum three-body scattering' in 'Nuclear Forces for Precision Nuclear Physics: A Collection of Perspectives'"
+title: "Chapter 'Few-body emulators based on eigenvector continuation' in 'Nuclear Forces for Precision Nuclear Physics: A Collection of Perspectives'"
 author: "Christian Drischler and Xilin Zhang"
 doi: "10.1007/s00601-022-01749-x"
 arxiv: "2202.01105"
