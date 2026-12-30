@@ -1,10 +1,10 @@
 ---
 title: "Active learning emulators for nuclear two-body scattering in momentum space"
 author: Abhinav Giri, Jane Kim, Christian Drischler, Charlotte Elster, and Dick Furnstahl
-doi: "" 
+doi: "https://doi.org/10.1103/s6my-pqs9" 
 arxiv: "2512.17842"
-pub: ""
-link: ""
+pub: "Phys. Rev. C 113, 044001"
+link: "https://journals.aps.org/prc/abstract/10.1103/s6my-pqs9"
 notebook_link: "https://github.com/buqeye/ms_greedy_emulator"
 ---
 
